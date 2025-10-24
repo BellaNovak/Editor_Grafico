@@ -1,0 +1,7 @@
+These instructions are for a Linux system, but the process should be similar for other platforms.  Be sure that you have the following software installed in addition to the standard build tools:
+- Qt 4.6.1 or newer
+
+Open a terminal and issue the following instructions to build and install Jade:
+$ qmake
+$ make
+# make install

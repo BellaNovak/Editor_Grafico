@@ -1,0 +1,6 @@
+v1.0.2
+- Fixed unwanted zoom to fit after Save As...
+- Fixed source so that it can be built using either Qt4 or Qt5
+
+v1.0.1
+- Initial SourceForge release

@@ -1,0 +1,10 @@
+Jade (Just Another Diagram Editor) is cross-platform diagram editing software.   It is similar in scope to Gnome Dia or Microsoft Visio.  It is released under the GNU General Public License version 3.0 and is available for Windows, Linux, and likely any other platform that is supported by the Qt library.
+
+See the INSTALL file for instructions on how to build Jade from source.
+
+See the COPYING file for information on the GNU General Public License version 3.0.
+
+See the CHANGES file for information on what has changed between versions.
+
+To contact the author, use SourceForge or the following email address:
+jadeprogram@gmail.com
